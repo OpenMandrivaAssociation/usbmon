@@ -2,11 +2,11 @@
 
 Name:		usbmon
 Version:	6.1
-Release:	1
+Release:	2
 Summary:	A basic front-end to usbmon
 Group:		Development/Other
 License:	GPLv2
-URL:		https://people.redhat.com/zaitcev/linux/
+URL:		https://github.com/radupotop/usbmon
 Source:		http://people.redhat.com/zaitcev/linux/%{name}-%{version}.tar.gz
 
 BuildRequires:	make
